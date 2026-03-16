@@ -13,7 +13,7 @@ const Hero: React.FC = () => {
               <span className="gradient-text"> Amazing</span>
             </h1>
             <p className="hero-description">
-              Create stunning websites and applications with our modern tools and 
+              (OTHER BRANCH) Create stunning websites and applications with our modern tools and 
               cutting-edge technology. Join thousands of developers who trust our platform.
             </p>
             <div className="hero-actions">
