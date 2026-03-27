@@ -31,12 +31,12 @@
 .hero-actions {
   display: flex;
   gap: 1rem;
-  margin-bottom: 3rem;
 }
 
 .hero-stats {
   display: flex;
   gap: 2rem;
+  margin-bottom: 2.5rem;
 }
 
 .stat {
