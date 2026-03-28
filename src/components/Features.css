@@ -25,6 +25,15 @@
   border-color: #667eea;
 }
 
+.feature-card-interactive {
+  cursor: pointer;
+}
+
+.feature-card-interactive:hover {
+  border-color: #667eea;
+  padding: 2.75rem;
+}
+
 .feature-icon {
   font-size: 3rem;
   margin-bottom: 1.5rem;
